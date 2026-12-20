@@ -1,5 +1,8 @@
 # DeluxeHub-Menu-Ui (DeluxeMenus 1.14.1 可视化 UI 编辑器)
 
+> [!IMPORTANT]
+> 目前仅兼容 **1.21.11** 版本的 **DeluxeMenus-1.14.1** 版本。如需兼容其他版本以及其他菜单插件，请拉取兼容。
+
 面向 Minecraft **DeluxeMenus 1.14.1** 的可视化菜单编辑器（React + Vite + TypeScript + Electron），支持在线/本地网页开发模式与 Windows 独立便携版 `.exe` 打包。
 
 ## 主要功能
