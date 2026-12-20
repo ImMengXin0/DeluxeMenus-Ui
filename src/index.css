@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #0b0e14;
+    color: #e5e7eb;
+    font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Minecraft Chest Slot & Panel Aesthetics */
+.mc-chest-panel {
+  background-color: #c6c6c6;
+  border-top: 3px solid #ffffff;
+  border-left: 3px solid #ffffff;
+  border-right: 3px solid #555555;
+  border-bottom: 3px solid #555555;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.6), inset 0 0 0 1px #00000022;
+}
+
+.mc-slot {
+  background-color: #8b8b8b;
+  border-top: 2px solid #373737;
+  border-left: 2px solid #373737;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  image-rendering: pixelated;
+}
+
+.mc-slot:hover {
+  background-color: #9e9e9e;
+}
+
+.mc-slot-selected {
+  box-shadow: inset 0 0 0 2px #facc15, 0 0 12px rgba(250, 204, 21, 0.45);
+}
+
+.mc-tooltip {
+  background: rgba(16, 0, 16, 0.94);
+  border: 2px solid #280066;
+  box-shadow:
+    0 0 0 2px #100010,
+    inset 0 0 0 1px #5000ff88,
+    0 12px 30px rgba(0, 0, 0, 0.75);
+  font-family: 'JetBrains Mono', 'Consolas', 'Microsoft YaHei', monospace;
+}
+
+.mc-obfuscated {
+  display: inline-block;
+  filter: blur(0.6px);
+  animation: mc-jitter 0.14s infinite alternate;
+}
+
+@keyframes mc-jitter {
+  0% { transform: translate(0, 0); opacity: 0.95; }
+  50% { transform: translate(0.5px, -0.5px); opacity: 0.75; }
+  100% { transform: translate(-0.5px, 0.5px); opacity: 1; }
+}
+
+.mc-glint::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(125deg, transparent 25%, rgba(192, 132, 252, 0.35) 50%, transparent 75%);
+  background-size: 200% 200%;
+  animation: glint-sweep 2.6s linear infinite;
+}
+
+@keyframes glint-sweep {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Dark custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #11151d;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b3242;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3d465c;
+}
